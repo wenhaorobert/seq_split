@@ -1,0 +1,7 @@
+{
+    "installOptions": {
+        "installFromRepository": false,
+        "libraryPath": "/Users/wr/Documents/Coding/R/seq_split/renv/library/macos/R-4.5/x86_64-apple-darwin20",
+        "installDependencies": true
+    }
+}
