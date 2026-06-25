@@ -1,0 +1,12 @@
+name: seq_split
+title: seq_split
+username: wenhaorobert
+account: wenhaorobert
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 17551000
+bundleId: 12177692
+url: https://wenhaorobert.shinyapps.io/seq_split/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
